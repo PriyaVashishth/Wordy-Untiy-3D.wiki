@@ -13,3 +13,5 @@ Initially, the game is set up with a Gun in the bottom center of the screen and 
 falling from the top. The aim of the player is to shoot the spheres with letters which make up the Question Word in any random order to earn 10 points for each correct letter. The player loses 2 points for hitting
 every wrong letter. Also, the player has to save the gun from colliding with the spheres falling directly on the gun. Whenever the player finds a sphere with a target letter, he shall rotate the Gun using the arrow
 keys on the keyboard accordingly, and shoot using the left mouse button. The game ends when either the player scores more than 70 points or when any hazard/sphere destroys the gun by falling on it.
+
+P.S. Assets and Library files also exist. They haven't been uploaded yet.
